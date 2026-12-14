@@ -38,4 +38,4 @@ Nothing is finished yet. The recipe is built during the session, and the recordi
 
 ## Run it yourself
 
-You need the [Moderne CLI](https://docs.moderne.io/user-documentation/moderne-cli/getting-started/cli-intro) and a Java build setup for the target project. Exact commands are added here once we have run them on stream.
+You need the [Moderne CLI](https://docs.moderne.io) and a Java build setup for the target project. Exact commands are added here once we have run them on stream.
